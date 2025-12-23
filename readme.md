@@ -54,6 +54,3 @@ This project demonstrates how **computer vision and hand tracking** can be used 
 | Quit Game | Press `Q` |
 
 ---
-
-## Project Structure
-
